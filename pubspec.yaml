@@ -1,0 +1,20 @@
+name: ticket_app
+description: "A new Flutter project."
+publish_to: 'none'
+
+environment:
+  sdk: '^3.13.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/logo.jpg
+    - assets/hotel_1.jpg
+    - assets/hotel_2.jpeg
+    - assets/hotel_3.jpeg
